@@ -12,7 +12,7 @@
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 OyasumiVR                        🕘 678 hrs 7 mins
+🎮 OyasumiVR                        🕘 683 hrs 7 mins
 🎮 VRChat                           🕘 3622 hrs 47 mins
 🎮 SteamVR                          🕘 2481 hrs 52 mins
 🎮 OVR Advanced Settings            🕘 2330 hrs 52 mins
