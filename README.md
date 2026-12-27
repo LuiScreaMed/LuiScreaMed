@@ -15,8 +15,8 @@
 🎮 SteamVR                          🕘 2559 hrs 7 mins
 🎮 OVR Advanced Settings            🕘 2407 hrs 56 mins
 🎮 Standable: Full Body Estimation  🕘 1740 hrs 2 mins
-🎮 OyasumiVR                        🕘 741 hrs 29 mins
-🎮 VRChat                           🕘 3678 hrs 41 mins
+🎮 OyasumiVR                        🕘 741 hrs 32 mins
+🎮 VRChat                           🕘 3678 hrs 43 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
