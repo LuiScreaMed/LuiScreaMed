@@ -12,11 +12,11 @@
 <!-- steam-box start -->
 🎮 Recently played Steam games
 ```text
-🎮 SteamVR                          🕘 2625 hrs 43 mins
-🎮 OVR Advanced Settings            🕘 2474 hrs 22 mins
-🎮 Standable: Full Body Estimation  🕘 1806 hrs 27 mins
-🎮 VRHandsFrame                     🕘 153 hrs 26 mins
-🎮 VRChat                           🕘 3738 hrs 54 mins
+🎮 SteamVR                          🕘 2633 hrs 13 mins
+🎮 OVR Advanced Settings            🕘 2481 hrs 52 mins
+🎮 Standable: Full Body Estimation  🕘 1813 hrs 57 mins
+🎮 VRHandsFrame                     🕘 160 hrs 56 mins
+🎮 VRChat                           🕘 3746 hrs 24 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
